@@ -1,0 +1,7 @@
+---
+---
+<!doctype html><html lang="nl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI nieuws | Dagelijks overzicht</title>
+<style>body{background:#faf9f4;color:#142e38;font:18px/1.65 system-ui;margin:5vh auto;padding:0 6%;max-width:760px}header{border-top:6px solid;padding:1em 0;color:#00665c;letter-spacing:.13em;font:bold 13px system-ui}h1,h2{font: bold 2em/1.15 Georgia}h1{font-size:clamp(48px,10vw,90px);margin:.3em 0}article,footer{margin-top:3em;border-top:1px solid #abc;padding-top:1.5em}a,time{color:#00665c}footer,time{font-size:15px}</style>
+<header>DAGELIJKS OVERZICHT</header><h1>AI nieuws</h1><p>Technologie, onderwijs en onderzoek</p>
+{% for post in site.posts %}<article id="d{{post.date | date: '%Y%m%d'}}"><time>{{post.date | date: "%d.%m.%Y"}}</time>{% if forloop.first %}<h2>{{post.title | escape}}</h2>{{post.content}}{% else %}<details><summary>{{post.title | escape}}</summary>{{post.content}}</details>{% endif %}</article>{% else %}<p>De eerste editie verschijnt na de eerste succesvolle publicatie.</p>{% endfor %}
+<footer>Samengesteld met AI. Raadpleeg de oorspronkelijke bronnen bij elk bericht.</footer></html>
