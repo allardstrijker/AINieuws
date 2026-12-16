@@ -1,12 +1,5 @@
 ---
-layout: basis
+layout: krant
 title: Dagelijks overzicht
+home: true
 ---
-{% for post in site.posts %}
-{% if forloop.first %}
-<article><nav><time><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M7 14h3m4 0h3m-10 3h3"/></svg>{{post.date | date: "%d.%m.%Y"}}</time>{% if post.layout == 'editie' %}<a href="{{post.url | relative_url}}">Open deze editie <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>{% endif %}</nav>
-<h1>{{post.title | escape}}</h1>{{post.content}}</article>
-{% else %}
-{% if forloop.index == 2 %}<h2 class="archive"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M2 4h20v5H2zM4 9v11h16V9M9 13h6"/></svg>Eerdere edities</h2>{% endif %}
-<div class="row"><time><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M7 14h3m4 0h3m-10 3h3"/></svg>{{post.date | date: "%d.%m.%Y"}}</time>{% if post.layout == "editie" %}<a href="{{post.url | relative_url}}">{{post.title | escape}}</a><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>{% else %}<details><summary>{{post.title | escape}}</summary>{{post.content}}</details>{% endif %}</div>
-{% endif %}{% endfor %}
