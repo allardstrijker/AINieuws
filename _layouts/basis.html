@@ -20,10 +20,26 @@ h1,h2,h3{line-height:1.16;letter-spacing:-.035em}h1{font-size:clamp(32px,5vw,48p
 .row a{font-size:19px;flex:1;min-width:200px;color:black}footer{margin-top:42px;font-size:14px}
 @media(max-width:600px){.topics{font-size:12px;gap:6px}.topics svg{width:16px}.topics span{gap:3px}.logo{width:23%}.wrap{padding:24px 0}small{font-size:10px}body{font-size:17px}.row a{flex-basis:100%}}
 @media(max-width:420px){.wrap{position:relative}.wrap>div{width:100%}.logo{position:absolute;right:0;top:15px;width:70px}.topics{justify-content:space-between;margin-top:22px;font-size:clamp(10px,3vw,12px)}.topics svg{width:15px}}
-</style>
+</style><link rel="stylesheet" href="{{ '/kolommen.css' | relative_url }}">
 <header><div class="wrap"><div><small>Dagelijks overzicht</small><a href="{{ site.baseurl }}/">AI nieuws</a>
 <div class="topics"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 9h6v6H9z"/></svg>Technologie</span><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6m4-2v8"/></svg>Onderwijs</span><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 11l2-2 2 2 2-3"/></svg>Onderzoek</span></div></div>
 <svg class="logo" aria-hidden="true" viewBox="0 0 220 202">
 <g transform="rotate(0 110 128)"><path fill="#f57e37" d="M110 8 20 164l6 12 91-156z"/><path fill="#ffb39f" d="M117 20 26 176h15l83-144z"/><path fill="#ffded0" d="M110 8h14l7 12h-14z"/></g><g transform="rotate(120 110 128)"><path fill="#f57e37" d="M110 8 20 164l6 12 91-156z"/><path fill="#ffb39f" d="M117 20 26 176h15l83-144z"/><path fill="#ffded0" d="M110 8h14l7 12h-14z"/></g><g transform="rotate(240 110 128)"><path fill="#f57e37" d="M110 8 20 164l6 12 91-156z"/><path fill="#ffb39f" d="M117 20 26 176h15l83-144z"/><path fill="#ffded0" d="M110 8h14l7 12h-14z"/></g>
 </svg></div></header>
-<main>{{content}}<footer>Samengesteld met AI. Raadpleeg de oorspronkelijke bronnen bij elk bericht.</footer></main></html>
+<main class="as-layout"><aside class="as-left as-box as-links"><h2>Edities</h2><a href="{{ '/' | relative_url }}">Dagelijks overzicht</a>{% for post in site.posts %}<a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% endfor %}</aside><div class="feed">{{content}}</div><div class="as-right">
+  <div class="as-box as-links" role="navigation" aria-label="Andere websites">
+    <h2>Andere websites</h2>
+      <a href="https://www.allardstrijker.nl/">Allard Strijker</a>
+      <a href="https://ainieuws.allardstrijker.nl/" aria-current="true">AI nieuws</a>
+      <a href="https://allardstrijker.github.io/toetsingai/">AI en toetsing</a>
+      <a href="https://allardstrijker.github.io/21ev/">Algemene vaardigheden</a>
+      <a href="https://avatars.allardstrijker.nl/">Collegiale consultatie</a>
+      <a href="https://curriculumontwikkeling.allardstrijker.nl/">Curriculumontwikkeling</a>
+      <a href="https://allardstrijker.github.io/CRCPLNNR/">Curriculumplanner</a>
+      <a href="https://allardstrijker.github.io/CRCPLNNRHBO/">Curriculumplanner hbo</a>
+      <a href="https://allardstrijker.github.io/DGAI2026/">Digitale geletterdheid en AI</a>
+      <a href="https://allardstrijker.github.io/Mindmaps/">Mindmaps</a>
+      <a href="https://prompts.allardstrijker.nl/">Prompts</a>
+      <a href="https://toetsing.allardstrijker.nl/">Toetsing</a>
+  </div>
+</div><footer>Samengesteld met AI. Raadpleeg de oorspronkelijke bronnen bij elk bericht.</footer></main></html>
