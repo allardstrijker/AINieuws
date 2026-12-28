@@ -1,0 +1,8 @@
+title: "AI nieuws"
+description: "AI · Technologie · Onderwijs · Onderzoek"
+url: "https://ainieuws.allardstrijker.nl"
+baseurl: ""
+timezone: Europe/Amsterdam
+future: true
+education: false
+permalink: /:year/:month/:day/
